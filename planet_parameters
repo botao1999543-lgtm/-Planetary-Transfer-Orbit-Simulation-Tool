@@ -1,0 +1,62 @@
+[
+    {
+        "planet_name": "Vulkan",
+        "radius": 0.14,
+        "orbital_period": 0.27
+    },
+    {
+        "planet_name": "Merkur",
+        "radius": 0.387098,
+        "orbital_period": 0.240846
+    },
+    {
+        "planet_name": "Venus",
+        "radius": 0.723332,
+        "orbital_period": 0.615187
+    },
+    {
+        "planet_name":"Erde",
+        "radius":1,
+        "orbital_period":1
+    },
+    {
+        "planet_name":"Mars",
+        "radius":1.52368055,
+        "orbital_period":1.88085
+    },
+    {
+        "planet_name": "Phaeton",
+        "radius": 2.77,
+        "orbital_period": 4.60
+    },
+    {
+        "planet_name": "Jupiter",
+        "radius": 5.2038,
+        "orbital_period": 11.862
+    },
+    {
+        "planet_name": "Fünfter Gigant",
+        "radius": 9,
+        "orbital_period": 27
+    },
+    {
+        "planet_name": "Saturn",
+        "radius": 9.5826,
+        "orbital_period": 29.4475
+    },
+    {
+        "planet_name": "Uranus",
+        "radius": 19.19126,
+        "orbital_period": 84.0205
+    },
+    {
+        "planet_name": "Neptun",
+        "radius": 30.07,
+        "orbital_period": 164.8
+    },
+    {
+        "planet_name": "Nemesis",
+        "radius": 95000,
+        "orbital_period": 29000000
+    }
+]
