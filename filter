@@ -1,0 +1,48 @@
+"""Einfaches Modul zum Einlesen und Filtern von Planeten aus einer JSON-Datei.
+Die Kommentare sind deutsch, die Variablennamen bleiben englisch (Aufgabenstil).
+"""
+
+import json
+
+
+# Klasse für Planetenobjekte.
+class Planet:  # pylint: disable=too-few-public-methods
+    """Kleines Datenobjekt: name, radius (AE), period (Jahre)."""
+
+    def __init__(self, name, radius, period):
+        # Name des Planeten
+        self.name = name
+        # Bahnradius in AE
+        self.radius = radius
+        # Umlaufzeit in Jahren
+        self.period = period
+
+
+def load_planets(filepath):
+    """Liest die JSON-Datei und gibt eine Liste von Planet-Objekten zurück."""
+    planets = []
+    with open(filepath, "r", encoding="utf8") as f:
+        data = json.load(f)
+        for item in data:
+            p = Planet(item["planet_name"], item["radius"], item["orbital_period"])
+            planets.append(p)
+    return planets
+
+
+def filter_planets(planets):
+    """Filtert mit einer Whitelist: nur echte Planeten des Sonnensystems bleiben übrig."""
+    # Nur diese Planeten gelten als real im Sonnensystem
+    whitelist = ["Merkur", "Venus", "Erde", "Mars", "Jupiter", "Saturn", "Uranus", "Neptun"]
+    result = []
+    for p in planets:
+        if p.name in whitelist:
+            result.append(p)
+    return result
+
+
+def find_planet(name, planets):
+    """Sucht (case-insensitive) nach einem Planeten in der Liste."""
+    for p in planets:
+        if p.name.lower() == name.lower():
+            return p
+    return None
